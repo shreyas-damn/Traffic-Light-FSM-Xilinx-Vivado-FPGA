@@ -1,1 +1,1 @@
-# 2-way-traffic-light-FSM-using-Xilinx-Vivado
+#Traffic Light FSM Using Xininx Vivado
