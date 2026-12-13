@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/0210030c-b44d-43ad-a431-b32779bebde6
+
 # Traffic Light Controller – FPGA Implementation
 
 A Finite State Machine (FSM)-based traffic light controller designed using Verilog RTL and deployed on the **Vicharak SHRIKE LITE** hybrid RP2040–FPGA development board.
